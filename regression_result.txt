@@ -1,0 +1,3 @@
+Not enough data to train regression model reliably.
+Available samples: 0. Minimum required: 30.
+Saved merged_data.csv for inspection. Consider providing more historical rows or aligning dates.

@@ -1,0 +1,25 @@
+Historical data shape: (27977, 19)
+Fear-Greed data shape: (2644, 2)
+
+Historical close price summary:
+count     27977.000000
+mean         65.857700
+std        1202.170428
+min      -34338.534090
+25%           0.000000
+50%           0.000000
+75%           2.265539
+max      115287.000000
+
+Fear-Greed score summary:
+count    2644.000000
+mean       46.981089
+std        21.827680
+min         5.000000
+25%        28.000000
+50%        46.000000
+75%        66.000000
+max        95.000000
+
+Correlation between fear_greed_score and next_day_return:
+nan

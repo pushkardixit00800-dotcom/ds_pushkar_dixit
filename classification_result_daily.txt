@@ -1,0 +1,1 @@
+Not enough daily samples for classification. Available: 5.

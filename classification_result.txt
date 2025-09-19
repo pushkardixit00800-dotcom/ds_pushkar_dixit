@@ -1,0 +1,2 @@
+Not enough data to train classification model reliably.
+Available samples: 0. Minimum required: 30.
